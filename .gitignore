@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Tool runtime files
+.github/modernize/
